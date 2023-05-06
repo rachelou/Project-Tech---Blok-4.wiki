@@ -8,6 +8,6 @@ Onze fancy datepicker is een mooie en gebruiksvriendelijke oplossing voor het se
 De fancy datepicker wordt vrijgegeven onder de MIT-licentie. Zie het bestand [LICENSE](https://github.com/rachelou/Project-Tech---Blok-4/blob/main/LICENSE) voor meer informatie.
 
 # Contact
-Voor vragen of opmerkingen kun je contact met ons opnemen via [support@fancydatepicker.com](mailto:support@fancydatepicker.com).
+Voor vragen of opmerkingen kun je contact met ons opnemen via [r.s.elouali@gmail.com](mailto:r.s.elouali@gmail.com).
 
 

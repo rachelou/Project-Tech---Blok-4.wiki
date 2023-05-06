@@ -1,0 +1,3 @@
+# Mindmap
+
+Om mijn datepicker-feature te ontwikkelen, heb ik een mindmap gemaakt in Miro. Hier heb ik verschillende onderwerpen bedacht en uiteindelijk gekozen voor het ontwikkelen van een datepicker-feature. Ik denk dat veel mensen het lastig vinden om een geschikte datum te kiezen en wil daarom een datepicker ontwikkelen die de gebruiker kan helpen bij het selecteren van de juiste datum. Ik heb ook een aantal functies bedacht die hierbij zouden helpen, zoals het selecteren van beschikbare data, het aangeven van favoriete datums en het gemakkelijk navigeren door de kalender. Ik wil me in eerste instantie richten op het selecteren van beschikbare data en later kijken naar het toevoegen van meer functies die de gebruiker kunnen helpen bij het kiezen van de juiste datum.

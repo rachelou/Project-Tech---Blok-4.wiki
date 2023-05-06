@@ -1,0 +1,5 @@
+• Tim wil een datepicker-app waarmee hij gemakkelijk kan kiezen uit een reeks beschikbare datums, zodat hij snel en efficiënt afspraken kan plannen. 
+• Tim wil een datepicker-app die hem helpt bij het vinden van datums die beschikbaar zijn voor hem en zijn vrienden, zodat hij gemakkelijker sociale activiteiten kan plannen.
+• Tim wil een datepicker-app die hem helpt bij het vinden van datums die passen bij zijn werkschema en beschikbaarheid, zodat hij efficiënter kan plannen en meer gedaan krijgt.
+• Tim wil een datepicker-app die hem helpt bij het vinden van datums die passen bij zijn reisplannen en beschikbaarheid, zodat hij efficiënter kan reizen en meer kan genieten van zijn tijd op reis.
+• Tim wil een datepicker-app die hem helpt bij het navigeren door de kalender, zodat hij gemakkelijk door de data kan bladeren en de juiste datum kan selecteren voor zijn gewenste boeking. 

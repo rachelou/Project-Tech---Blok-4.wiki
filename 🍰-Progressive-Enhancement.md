@@ -8,6 +8,7 @@ Het is belangrijk dat de app te allen tijde goed functioneert. Daarom moet de da
 
 ## Bevestiging van invoer niet zichtbaar als JS niet beschikbaar is
 Als de gebruiker geen JavaScript kan gebruiken in zijn of haar browser, dan zal het bevestigings niet zichtbaar zijn om verwarring te voorkomen en de gebruikerservaring te optimaliseren. In dat geval kan de gebruiker zijn of haar gewenste begindatum en einddatum invoeren en deze direct in de invoervelden zien. Hierdoor kan de gebruiker zijn of haar input controleren voordat de gegevens worden verzonden en kan de app goed functioneren zonder dat JavaScript vereist is.
+
 <img width="653" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/84c0e63c-1f1e-4f78-9f59-7b946fa358db">
 
 

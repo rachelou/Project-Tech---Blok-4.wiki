@@ -6,5 +6,7 @@
 • [👤 Doelgroep](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%91%A4-Doelgroep)
 <br>
 • [✨ Inspiratie](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%E2%9C%A8-Inspiratie)
-
-
+<br>
+[🗣️ Job Stories](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%97%A3%EF%B8%8F-Job-Stories)
+<br> 
+[🔑 Requirement list](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%94%91-Requirement-list)

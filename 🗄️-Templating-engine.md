@@ -28,5 +28,5 @@ Keuze:
 <br>
 Mijn keuze gaat uit naar EJS. Ik kies voor EJS omdat de syntax vergelijkbaar is met JavaScript en het gemakkelijk te leren is.
 
-## React voor dyanmische data
+## React
 Voor mijn front-end heb ik ervoor gekozen om React te gebruiken, wat betekent dat ik minder gebruik zal maken van EJS als mijn templating engine. Met React kan ik componentgebaseerde UI's bouwen, waardoor ik dynamische en interactieve gebruikersinterfaces kan creëren. In plaats van EJS-templating te gebruiken om HTML-pagina's te genereren, maak ik gebruik van React-componenten om de gebruikersinterface modulair en herbruikbaar te maken. Dit stelt me in staat om efficiënter en flexibeler met mijn front-end te werken

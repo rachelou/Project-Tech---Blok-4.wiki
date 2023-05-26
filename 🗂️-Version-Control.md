@@ -1,0 +1,5 @@
+Voor mijn project maak ik gebruik van Git en GitHub als version control. Het mooie aan Git is dat je eenvoudig bestanden kunt verzenden naar GitHub via de terminal. Telkens wanneer je iets via Git naar GitHub verzendt, creëer je in feite een nieuwe versie. Dit biedt de mogelijkheid om terug te kijken naar een versie waarin je code nog wel correct functioneerde, mocht je per ongeluk iets kapot hebben gemaakt in een latere versie.
+
+Het is echter belangrijk om regelmatig je werk op te slaan in GitHub, zodat je meerdere versies hebt om op terug te vallen. Hoewel je de neiging hebt om alleen bij belangrijke mijlpalen een versie op te slaan, is het eigenlijk verstandiger om na elke kleine verandering een nieuwe versie te maken. Op die manier behoud je een gedetailleerd overzicht van je werk en kun je gemakkelijk terugkeren naar een specifieke versie als dat nodig is.
+
+Door regelmatig versies op te slaan, maximaliseer je de voordelen van Git en GitHub als version control tools. Het stelt je in staat om je code op een georganiseerde en flexibele manier te beheren, waardoor je efficiënter kunt werken en eventuele fouten snel kunt opsporen en corrigeren.

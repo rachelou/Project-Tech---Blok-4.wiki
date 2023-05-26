@@ -4,3 +4,5 @@ Als startpunt heb ik een napkin prototype gecreëerd om mijn concept te visualis
 
 # Hi-fi Wireframe
 
+
+![wireframes (1)](https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/998d4bd1-8ab1-49b4-9f70-0826e23534b7)

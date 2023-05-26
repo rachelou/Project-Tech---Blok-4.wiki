@@ -29,6 +29,8 @@
 
 # Front-end
 • [🍰 Progressive Enhancement](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%8D%B0-Progressive-Enhancement)
+• [🔌 API's & Componenten](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%94%8C-API's-&-Componenten)
+
 
 
 

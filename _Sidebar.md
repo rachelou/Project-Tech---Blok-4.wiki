@@ -24,6 +24,9 @@
 • [🗄️ Templating engine](https://github.com/stefanradouane/bloktech-individueel/wiki/templating)
 <br>
 • [🗄️ Database Structuur](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%97%84%EF%B8%8F-Database-Structuur)
+<br>
+[🧱 Application structure](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%A7%B1-Application-structure)
+
 
 
 

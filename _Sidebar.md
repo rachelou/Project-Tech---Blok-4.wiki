@@ -20,6 +20,7 @@
 <br>
 • [🎗️ Linters & Formatters](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%8E%97%EF%B8%8F-Linters-&-Formatters)
 <br>
-• [https://github.com/stefanradouane/bloktech-individueel/wiki/templating](🗄️ Templating engine)
+• [🗄️ Templating engine](https://github.com/stefanradouane/bloktech-individueel/wiki/templating)
+
 
 

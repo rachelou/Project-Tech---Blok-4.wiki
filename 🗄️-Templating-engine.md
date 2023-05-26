@@ -13,7 +13,7 @@ Nadelen:
 * Foutgevoeligheid.
 
 ## EJS:
-* Voordelen: 
+Voordelen: 
 * Gebruikt dezelfde syntax als JavaScript.
 * Goede foutmeldingen.
 * Snelle template engine.

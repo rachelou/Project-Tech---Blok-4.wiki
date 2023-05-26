@@ -3,9 +3,9 @@ Ik heb gekeken naar twee template engines: PUG en EJS. Hieronder zal ik mijn uit
 ## PUG:
 Voordelen:
 
-• Leesbare syntax. - Gebruikt een volledig eigen syntax.
-• Mogelijkheid om templates te hergebruiken in andere programma's.
-• Snelle template engine.
+* • Leesbare syntax. - Gebruikt een volledig eigen syntax.
+* • Mogelijkheid om templates te hergebruiken in andere programma's.
+* • Snelle template engine.
 <br>
 Nadelen:
 

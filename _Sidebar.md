@@ -15,5 +15,5 @@
 
 # Configuration
 • [🗂️ Version Control](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%97%82%EF%B8%8F-Version-Control)
-
+• [💬 Text Editor](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%92%AC-Text-Editor)
 

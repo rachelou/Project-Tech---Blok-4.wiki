@@ -10,3 +10,6 @@
 • [🗣️ Job Stories](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%97%A3%EF%B8%8F-Job-Stories)
 <br> 
 • [🔑 Requirement list](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%94%91-Requirement-list)
+<br>
+• [Interface](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%96%A5%EF%B8%8F-Interface)
+

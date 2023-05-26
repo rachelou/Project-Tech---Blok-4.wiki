@@ -1,0 +1,1 @@
+Ik maak gebruik van 'Visual Studio Code' als code-editor. In deze editor werk ik met verschillende bestandsextensies. Ik vind Visual Studio Code een handige applicatie omdat het een breed scala aan extensies biedt. Tijdens mijn onderzoek heb ik enkele extensies ontdekt.

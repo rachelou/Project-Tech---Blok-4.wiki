@@ -1,0 +1,2 @@
+# Client/Server Workflow
+In mijn repository heb ik twee mappen. Een map is voor de back-end en de andere is voor de frontend. Wanneer een gebruiker een datum selecteert, wordt deze selectie eerst naar de webserver verzonden. Vanaf de server wordt deze data vervolgens naar mijn MongoDB-database gestuurd. Deze gegevens moeten vervolgens kunnen worden opgehaald in een admin-weergave. Het doel is dat de admin alle boekingen kan zien.

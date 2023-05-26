@@ -21,7 +21,7 @@
 • [🎗️ Linters & Formatters](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%8E%97%EF%B8%8F-Linters-&-Formatters)
 
 # Server-side
-• [🗄️ Templating engine](https://github.com/stefanradouane/bloktech-individueel/wiki/templating)
+• [🗄️ Templating engine](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%97%84%EF%B8%8F-Templating-engine)
 <br>
 • [🗄️ Database Structuur](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%97%84%EF%B8%8F-Database-Structuur)
 <br>

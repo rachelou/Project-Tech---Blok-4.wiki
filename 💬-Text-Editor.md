@@ -21,7 +21,7 @@ Colorize - Kleurcode visualisator
 Genie AI - Voor troubleshooten code
 
 # Gitignore
-To keep my github repository clean, I added some files to my ".gitignore" file. Those are the following:
+Om mijn GitHub-repository schoon te houden, heb ik enkele bestanden toegevoegd aan mijn ".gitignore"-bestand. Dit zijn de volgende:
 
 '# My adds'
 `# Node.js

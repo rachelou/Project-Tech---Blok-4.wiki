@@ -23,7 +23,7 @@ Genie AI - Voor troubleshooten code
 # Gitignore
 To keep my github repository clean, I added some files to my ".gitignore" file. Those are the following:
 
-# My adds
+'# My adds'
 `# Node.js
 node_modules/
 npm-debug.log*
@@ -31,7 +31,7 @@ yarn-debug.log*
 yarn-error.log*
 .env
 
-# IDEs and editors
+'# IDEs and editors'
 .vscode/
 .idea/
 *.suo
@@ -41,7 +41,7 @@ yarn-error.log*
 *.swp
 .eslintrc.js
 
-# other
+'# other'
 .DS_Store`
 
 

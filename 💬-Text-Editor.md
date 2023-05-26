@@ -5,3 +5,15 @@ Ik heb geen wijzigingen aangebracht in de instellingen van het lettertype. Ik he
 
 ![image](https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/73ef4d58-283d-4a90-8630-3852786f6d49)
 
+# Extensies
+Prettier - Code formatter
+Markdownlimit - Mark down linting
+Live server - Gemakkelijk wijzigingen bekijken
+Intellie
+HTML 5 - Boilerplate voor boilerplate snippets
+ESLint - linting
+Colorize - Kleurcode visualisator
+Genie AI - Voor troubleshooten code
+
+
+

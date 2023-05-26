@@ -9,19 +9,19 @@ Voordelen:
 <br>
 Nadelen:
 
-Documentatie kan moeilijk te begrijpen zijn.
-Foutgevoeligheid.
+* Documentatie kan moeilijk te begrijpen zijn.
+* Foutgevoeligheid.
 
 ## EJS:
-Voordelen: 
-Gebruikt dezelfde syntax als JavaScript.
-Goede foutmeldingen.
-Snelle template engine.
-Makkelijk te leren.
+* Voordelen: 
+* Gebruikt dezelfde syntax als JavaScript.
+* Goede foutmeldingen.
+* Snelle template engine.
+* Makkelijk te leren.
 <br>
 Nadelen:
-Het schrijven van code met <% %> kan de leesbaarheid verminderen.
-Code schrijf je met <% %> dit maakt code onoverzichtelijk
+* Het schrijven van code met <% %> kan de leesbaarheid verminderen.
+* Code schrijf je met <% %> dit maakt code onoverzichtelijk
 <br>
 Keuze:
 Mijn keuze gaat uit naar EJS. Ik kies voor EJS omdat de syntax vergelijkbaar is met JavaScript en het gemakkelijk te leren is.

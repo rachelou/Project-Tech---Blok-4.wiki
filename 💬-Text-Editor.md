@@ -7,13 +7,19 @@ Ik heb geen wijzigingen aangebracht in de instellingen van het lettertype. Ik he
 
 # Extensies
 Prettier - Code formatter
+<br>
 Markdownlimit - Mark down linting
+<br>
 Live server - Gemakkelijk wijzigingen bekijken
-Intellie
+<br>
 HTML 5 - Boilerplate voor boilerplate snippets
+<br>
 ESLint - linting
+<br>
 Colorize - Kleurcode visualisator
+<br>
 Genie AI - Voor troubleshooten code
+
 
 
 

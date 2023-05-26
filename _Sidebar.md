@@ -17,4 +17,6 @@
 • [🗂️ Version Control](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%97%82%EF%B8%8F-Version-Control)
 <br>
 • [💬 Text Editor](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%92%AC-Text-Editor)
+<br>
+• [🎗️ Linters & Formatters](https://github.com/rachelou/Project-Tech---Blok-4/wiki/%F0%9F%8E%97%EF%B8%8F-Linters-&-Formatters)
 

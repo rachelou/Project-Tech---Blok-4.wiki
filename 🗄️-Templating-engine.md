@@ -23,6 +23,7 @@ Nadelen:
 * Het schrijven van code met <% %> kan de leesbaarheid verminderen.
 * Code schrijf je met <% %> dit maakt code onoverzichtelijk
 <br>
+<br>
 Keuze:
 <br>
 Mijn keuze gaat uit naar EJS. Ik kies voor EJS omdat de syntax vergelijkbaar is met JavaScript en het gemakkelijk te leren is.

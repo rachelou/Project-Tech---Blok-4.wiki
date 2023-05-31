@@ -6,29 +6,30 @@ Progressive Enhancement is een benadering in webontwikkeling waarbij er begonnen
 Er zijn gebruikers die een oude versie hebben van Safari, Android browser of gebruik maken van Internet Explorer. Hierbij kan het mogelijk zijn dat ES6 functies niet (of niet helemaal) ondersteunt worden. Daarom heb ik de knop om een reservering te versturen toch beschikbaar gemaakt voor de gebruikers die hier eventueel mee zouden kampen. Deze knop heeft dan alleen geen styling. 
 
 
-`{/* Render foutmelding als arrow functions niet worden ondersteund (Progressive enhancement) */}`
-                  `{!isArrowFunctionSupported ? (`
-                    `<span className="error">{nameError}</span>`
-                  `) : null}`
-                  `{/* Render op basis van arrow function ondersteuning (Progressive enhancement) */}`
-                  `{isArrowFunctionSupported ? (`
-                    `<Button`
-                      `variant="contained"`
-                      `onClick={handleButtonClick}`
-                      `className="buttonStyles"`
-                      `disabled={buttonDisabled}`
-                    `>`
-                      `Reserveer`
-                    `</Button>`
-                  `) : (`
-                    `<button`
-                      `onClick={handleButtonClick}`
-                      `className="buttonStyles"`
-                      `disabled={buttonDisabled}`
-                    `>`
-                      `Reserveer`
-                    `</button>`
-                  `)}`
+* `{/* Render foutmelding als arrow functions niet worden ondersteund (Progressive enhancement) */}`
+*                   `{!isArrowFunctionSupported ? (`
+*                     `<span className="error">{nameError}</span>`
+*                   `) : null}`
+*                   `{/* Render op basis van arrow function ondersteuning (Progressive enhancement) */}`
+*                   `{isArrowFunctionSupported ? (`
+*                     `<Button`
+*                       `variant="contained"`
+*                       `onClick={handleButtonClick}`
+*                       `className="buttonStyles"`
+*                       `disabled={buttonDisabled}`
+*                     `>`
+*                       `Reserveer`
+*                     `</Button>`
+*                   `) : (`
+*                     `<button`
+*                       `onClick={handleButtonClick}`
+*                       `className="buttonStyles"`
+*                       `disabled={buttonDisabled}`
+*                     `>`
+*                       `Reserveer`
+*                     `</button>`
+*                   `)}`
+
 
 
 ## Bevestiging van invoer niet zichtbaar als JS niet beschikbaar is

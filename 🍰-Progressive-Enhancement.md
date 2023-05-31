@@ -77,13 +77,27 @@ Er zijn gebruikers die een oude versie hebben van Safari, Android browser of geb
 
 
 
+## Input veld voor Naam
+Het kan ook zo zijn dat gebruikers een browser hebben, waarbij de validatie voor een veld niet wordt gedaan vanuit de browser. Daarom heb de validatie vanuit javascript ook gedaan, zodat er altijd feedback wordt gegevens als de invoer leeg is. 
 
+`// Validatie voor het naamveld als HTML browser validatie niet ondersteunt wordt (Progressive enhancement)
 
+const  validateName  = () => {
 
+if (name.trim() ===  "") {
 
+setNameError("Naam is verplicht");
 
-## Bevestiging van invoer niet zichtbaar als JS niet beschikbaar is
-Als de gebruiker geen JavaScript kan gebruiken in zijn of haar browser, dan zal het bevestigings niet zichtbaar zijn om verwarring te voorkomen en de gebruikerservaring te optimaliseren. In dat geval kan de gebruiker zijn of haar gewenste begindatum en einddatum invoeren en deze direct in de invoervelden zien. Hierdoor kan de gebruiker zijn of haar input controleren voordat de gegevens worden verzonden en kan de app goed functioneren zonder dat JavaScript vereist is.
+return  false;
+
+}
+
+setNameError("");
+
+return  true;
+
+};`
+
 
 
 

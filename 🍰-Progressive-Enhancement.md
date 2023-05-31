@@ -1,9 +1,34 @@
 Progressive Enhancement is een benadering in webontwikkeling waarbij er begonnen wordt met een eenvoudige, maar functionele versie van een website of webapplicatie en er vervolgens geavanceerdere functies en functionaliteiten aan toegevoegd worden. Op deze manier wordt ervoor gezorgd dat de website of applicatie voor iedereen werkt, ongeacht het type apparaat of de browsermogelijkheden van de gebruiker.
 
-# Hoe zal Progressive Enhancement toepassen in mijn project?
+# Hoe heb ik Progressive Enhancement toegepast in mijn project?
 
-## Redunantie
-Het is belangrijk dat de app te allen tijde goed functioneert. Daarom moet de datepicker ook werken wanneer JavaScript niet beschikbaar is op de browser van de gebruiker. In dat geval zal de browser-gegenereerde datepicker gebruikt moeten worden. Dit houdt in dat we geen gebruik kunnen maken van aangepaste JavaScript-gebaseerde datepickers, en de gebruiker zal de datepicker moeten selecteren door te klikken op het invoerveld en een datum te kiezen uit de kalender die verschijnt. 
+## ES6 arrow function ondersteuning
+Er zijn gebruikers die een oude versie hebben van Safari, Android browser of gebruik maken van Internet Explorer. Hierbij kan het mogelijk zijn dat ES6 functies niet (of niet helemaal) ondersteunt worden. Daarom heb ik de knop om een reservering te versturen toch beschikbaar gemaakt voor de gebruikers die hier eventueel mee zouden kampen. Deze knop heeft dan alleen geen styling. 
+
+
+`{/* Render foutmelding als arrow functions niet worden ondersteund (Progressive enhancement) */}
+                  {!isArrowFunctionSupported ? (
+                    <span className="error">{nameError}</span>
+                  ) : null}
+                  {/* Render op basis van arrow function ondersteuning (Progressive enhancement) */}
+                  {isArrowFunctionSupported ? (
+                    <Button
+                      variant="contained"
+                      onClick={handleButtonClick}
+                      className="buttonStyles"
+                      disabled={buttonDisabled}
+                    >
+                      Reserveer
+                    </Button>
+                  ) : (
+                    <button
+                      onClick={handleButtonClick}
+                      className="buttonStyles"
+                      disabled={buttonDisabled}
+                    >
+                      Reserveer
+                    </button>
+                  )}`
 
 
 ## Bevestiging van invoer niet zichtbaar als JS niet beschikbaar is

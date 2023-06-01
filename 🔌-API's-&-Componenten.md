@@ -50,7 +50,11 @@ De Fetch API is een web-API die beschikbaar is in moderne webbrowsers en kan wor
  
 
 ### Geolocation API
-Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken van de Geolocation API. De gebruiker krijgt dan het weer te voor de komende dagen in zijn gebied.  
+Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken van de Geolocation API. De gebruiker krijgt dan het weer te voor de komende dagen in zijn gebied.
+
+
+
+
 
 `useEffect(() => {
   navigator.geolocation.getCurrentPosition(

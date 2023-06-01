@@ -24,7 +24,6 @@ app.post("/submit-date-range", async (req, res) => {
 });
 ```
 ## Voor het ophalen van de ingevoerde date ranges heb ik GET gebruikt. Deze pagina is bedoeld voor de admin die op deze manier een overzicht heeft van alle boekingen
-// Homepage rendering
 
 ```
 app.get("", async (req, res) => {

@@ -52,47 +52,47 @@ De Fetch API is een web-API die beschikbaar is in moderne webbrowsers en kan wor
 ### Geolocation API
 Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken van de Geolocation API. De gebruiker krijgt dan het weer te voor de komende dagen in zijn gebied.  
 
-// Event handler voor het klikken op de knop
+`// Event handler voor het klikken op de knop`
 
-const  handleButtonClick  = () => {
+`const  handleButtonClick  = () => {`
 
-if (validateName()) {
+`if (validateName()) {`
 
-setButtonDisabled(true);
+`setButtonDisabled(true);`
 
   
 
-fetch("http://localhost:4123/submit-date-range", {
+`fetch("http://localhost:4123/submit-date-range", {`
 
-method:  "POST",
+`method:  "POST",`
 
-headers: {
+`headers: {`
 
-"Content-Type":  "application/json",
+`"Content-Type":  "application/json",`
 
-},
+`},`
 
-body:  JSON.stringify({ dateRange, name }),
+`body:  JSON.stringify({ dateRange, name }),`
 
-})
+`})`
 
-.then((response) =>  response.text())
+`.then((response) =>  response.text())`
 
-.then((data) => {
+`.then((data) => {`
 
-setServerResponse(data);
+`setServerResponse(data);`
 
-})
+`})`
 
-.catch((error) => {
+`.catch((error) => {`
 
-console.error("Fout:", error);
+`console.error("Fout:", error);`
 
-});
+`});`
 
-}
+`}`
 
-};
+`};`
  
 
 # Welke Libraries ga ik gebruiken?

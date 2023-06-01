@@ -52,31 +52,49 @@ De Fetch API is een web-API die beschikbaar is in moderne webbrowsers en kan wor
 ### Geolocation API
 Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken van de Geolocation API. De gebruiker krijgt dan het weer te voor de komende dagen in zijn gebied.  
 
- `  useEffect(() => {
-    navigator.geolocation.getCurrentPosition(
-      (position) => {
-        const latitude = position.coords.latitude;
-        const longitude = position.coords.longitude;
-        const apiUrl = "https://api.weatherapi.com/v1/forecast.json?key=${apiKey}&q=${latitude},${longitude}&days=4";
-`
+// Event handler voor het klikken op de knop
 
-         `axios
-          .get(apiUrl)
-          .then((response) => {
-            const weatherData = response.data;
-            const forecastData = weatherData.forecast.forecastday.slice(1, 5);
-            setWeatherForecast(forecastData);
-          })
-          .catch((error) => {
-            console.error("Fout:", error);
-          });
-      },
-      (error) => {
-        console.error("Fout:", error);
-      }
-    );
-  }, []);`
-`
+const  handleButtonClick  = () => {
+
+if (validateName()) {
+
+setButtonDisabled(true);
+
+  
+
+fetch("http://localhost:4123/submit-date-range", {
+
+method:  "POST",
+
+headers: {
+
+"Content-Type":  "application/json",
+
+},
+
+body:  JSON.stringify({ dateRange, name }),
+
+})
+
+.then((response) =>  response.text())
+
+.then((data) => {
+
+setServerResponse(data);
+
+})
+
+.catch((error) => {
+
+console.error("Fout:", error);
+
+});
+
+}
+
+};
+ 
+
 # Welke Libraries ga ik gebruiken?
 
 

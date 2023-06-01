@@ -57,7 +57,7 @@ Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken v
       (position) => {
         const latitude = position.coords.latitude;
         const longitude = position.coords.longitude;
-        const apiUrl = `https://api.weatherapi.com/v1/forecast.json?key=${apiKey}&q=${latitude},${longitude}&days=4`;
+        const apiUrl = "https://api.weatherapi.com/v1/forecast.json?key=${apiKey}&q=${latitude},${longitude}&days=4";
 
         axios
           .get(apiUrl)

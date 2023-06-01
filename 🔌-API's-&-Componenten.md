@@ -1,10 +1,88 @@
 # Welke API's ga ik gebruiken?
 
-## Fetch API 
-De Fetch API is een web-API die beschikbaar is in moderne webbrowsers en kan worden gebruikt om HTTP-verzoeken te maken vanuit JavaScript en om de bijbehorende HTTP-responsen te verwerken. Met de Fetch API kun je data in verschillende formaten, zoals JSON en XML, ophalen van een server en deze gebruiken om dynamische webpagina's te bouwen. Ik zal deze API gebruiken om data van de server op te halen 
+## Web APi's
+
+### Fetch API 
+De Fetch API is een web-API die beschikbaar is in moderne webbrowsers en kan worden gebruikt om HTTP-verzoeken te maken vanuit JavaScript en om de bijbehorende HTTP-responsen te verwerken. Met de Fetch API kun je data in verschillende formaten, zoals JSON en XML, ophalen van een server en deze gebruiken om dynamische webpagina's te bouwen. Ik zal deze API gebruiken om data van de server op te halen. 
+
+
+`// Event handler voor het klikken op de knop`
+
+`const  handleButtonClick  = () => {`
+
+`if (validateName()) {`
+
+`setButtonDisabled(true);`
+
+  
+
+`fetch("http://localhost:4123/submit-date-range", {`
+
+`method:  "POST",`
+
+`headers: {`
+
+`"Content-Type":  "application/json",`
+
+`},`
+
+`body:  JSON.stringify({ dateRange, name }),`
+
+`})`
+
+`.then((response) =>  response.text())`
+
+`.then((data) => {`
+
+`setServerResponse(data);`
+
+`})`
+
+`.catch((error) => {`
+
+`console.error("Fout:", error);`
+
+`});`
+
+`}`
+
+`};`
+ 
+
+### Geolocation API
+Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken van de Geolocation API. De gebruiker krijgt dan het weer te voor de komende dagen in zijn gebied.  
+
+  `useEffect(() => {`
+    `navigator.geolocation.getCurrentPosition(`
+      `(position) => {`
+        `const latitude = position.coords.latitude;`
+        `const longitude = position.coords.longitude;`
+        `const apiUrl = `https://api.weatherapi.com/v1/forecast.json?key=${apiKey}&q=${latitude},${longitude}&days=4`;`
+
+        `axios`
+          `.get(apiUrl)`
+          `.then((response) => {`
+            `const weatherData = response.data;`
+            `const forecastData = weatherData.forecast.forecastday.slice(1, 5);`
+            `setWeatherForecast(forecastData);`
+          `})`
+          `.catch((error) => {`
+            `console.error("Fout:", error);`
+          `});`
+      `},`
+      `(error) => {`
+        `console.error("Fout:", error);`
+      `}`
+    `);`
+  `}, []);`
 
 
 # Welke Libraries ga ik gebruiken?
+
+
+## React
+React ga ik gebruiken, omdat het mij helpt bij het bouwen van een datepicker-app door het gebruik van componenten. Een component is als een klein onderdeel van de app dat je steeds opnieuw kunt gebruiken. Voor een datepicker-app betekent dit dat je de datepicker zelf kunt maken als een apart stukje dat je kunt toevoegen aan andere delen van de app. Dit maakt het gemakkelijk om de datepicker overal te gebruiken waar je dat wilt. Daarnaast is React noodzakelijk om gebruik te maken van Material UI
+
 
 ## Material UI
 Om het ontwerpproces van mijn datepicker te versnellen, zal ik gebruik maken van de Datepicker-component in Material UI. Hiermee kan ik veel tijd besparen.

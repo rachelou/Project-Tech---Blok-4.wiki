@@ -10,6 +10,7 @@ Binnen mijn Database structuur is het belangrijk dat dat gebruikers de gegevens 
 
 # MongoDB Collection
 De structuur van de verstuurde data bestaat uit een array met 3 indexes namelijk: Aankomstdatum(0), vertrekdatum(1) en naam. 
+
 <img width="556" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/ecf4b700-11ae-4da7-9924-b20cf548013b">
 
 

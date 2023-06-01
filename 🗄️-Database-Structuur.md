@@ -8,4 +8,9 @@ Je kunt een database vergelijken met een georganiseerd archiefsysteem. De databa
 
 Binnen mijn Database structuur is het belangrijk dat dat gebruikers de gegevens die zij invoeren worden opgeslagen in database. De admin van de app kan deze dan weer terug zien in zijn admin view. De opgegeven "date range" wordt als string eerst verstuurd naar de webserver en vervolgens geschreven naar de Database. Van de CRUD-techniek ga ik gebruik maken van "Create" en "Read". 
 
+# MongoDB Collection
+De structuur van de verstuurde data bestaat uit een array met 3 indexes namelijk: Aankomstdatum(0), vertrekdatum(1) en naam. 
+<img width="556" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/ecf4b700-11ae-4da7-9924-b20cf548013b">
+
+
 

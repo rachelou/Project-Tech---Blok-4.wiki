@@ -78,6 +78,9 @@ Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken v
     );
   }, []);
   ```
+
+<img width="314" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/c5661e7b-ede5-4a9c-98e1-308a215951c1">
+
  
 
 # Welke Libraries ga ik gebruiken?

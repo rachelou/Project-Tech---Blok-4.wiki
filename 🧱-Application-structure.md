@@ -9,9 +9,11 @@ Samengevat: de back-end is verantwoordelijk voor het ontvangen van de gebruikers
 Hieronder zie je afbeeldingen van de admin-weergave die met EJS in de back-end wordt gerenderd en de pagina waar gebruikers een datum kunnen selecteren die in de front-end wordt gerenderd:
 
 Admin-weergave:
-Admin-weergave
+<img width="893" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/346e8b11-5f64-46bb-b8db-b785012efa3b">
+
 
 Pagina voor datumselectie:
-Pagina voor datumselectie
+<img width="725" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/4a7ee363-8839-47c1-8c50-77c116f6363a">
+
 
 Met deze workflow kunnen gebruikers een datum selecteren, worden de gegevens op de server verwerkt en opgeslagen in de database, en kan de beheerder later alle boekingen bekijken via het admin-paneel.

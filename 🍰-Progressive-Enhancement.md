@@ -1,6 +1,6 @@
 Progressive Enhancement is een benadering in webontwikkeling waarbij er begonnen wordt met een eenvoudige, maar functionele versie van een website of webapplicatie en er vervolgens geavanceerdere functies en functionaliteiten aan toegevoegd worden. Op deze manier wordt ervoor gezorgd dat de website of applicatie voor iedereen werkt, ongeacht het type apparaat of de browsermogelijkheden van de gebruiker.
 
-# Hoe heb ik Progressive Enhancement toegepast in mijn project?
+## Hoe heb ik Progressive Enhancement toegepast in mijn project?
 
 ## ES6 arrow function ondersteuning
 Er zijn gebruikers die een oude versie hebben van Safari, Android browser of gebruik maken van Internet Explorer. Hierbij kan het mogelijk zijn dat ES6 functies niet (of niet helemaal) ondersteunt worden. Daarom heb ik de knop om een reservering te versturen toch beschikbaar gemaakt voor de gebruikers die hier eventueel mee zouden kampen. Deze knop heeft dan alleen geen styling.

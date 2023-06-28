@@ -7,7 +7,7 @@ Progressive Enhancement is een benadering in webontwikkeling waarbij er begonnen
 ### ES6 arrow function ondersteuning
 Er zijn gebruikers die een oude versie hebben van Safari, Android browser of gebruik maken van Internet Explorer. Hierbij kan het mogelijk zijn dat ES6 functies niet (of niet helemaal) ondersteunt worden. Daarom heb ik de knop om een reservering te versturen toch beschikbaar gemaakt voor de gebruikers die hier eventueel mee zouden kampen. Deze knop heeft dan alleen geen styling.
 
-    ```{/* Render alleen als een datumbereik is geselecteerd */}
+```/* Render alleen als een datumbereik is geselecteerd */}
     
     {dateRange[0] !== null && dateRange[1] !== null && (
     
@@ -75,8 +75,7 @@ Er zijn gebruikers die een oude versie hebben van Safari, Android browser of geb
     
     )}
 
-<img width="716" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/9b1519e6-8d93-4469-b95d-a3b575cff889">
-```
+<img width="716" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/9b1519e6-8d93-4469-b95d-a3b575cff889">```
 
 
 ## Input veld voor Naam

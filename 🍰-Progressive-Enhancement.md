@@ -114,7 +114,7 @@ Er zijn gebruikers die een oude versie hebben van Safari, Android browser of geb
 
 
 
-## Input veld voor Naam
+### Input veld voor Naam
 Het kan ook zo zijn dat gebruikers een browser hebben, waarbij de validatie voor een veld niet wordt gedaan vanuit de browser. Daarom heb de validatie vanuit javascript ook gedaan, zodat er altijd feedback wordt gegevens als de invoer leeg is. 
 
 <img width="664" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/414c9cd1-a611-480c-b91e-9811ac0315c3">

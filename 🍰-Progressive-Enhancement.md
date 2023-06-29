@@ -76,7 +76,6 @@ Er zijn gebruikers die een oude versie hebben van Safari, Android browser of geb
     
     )}
 
-<img width="716" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/9b1519e6-8d93-4469-b95d-a3b575cff889">
 ```
 
 

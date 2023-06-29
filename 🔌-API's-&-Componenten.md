@@ -53,7 +53,7 @@ console.error("Fout:", error);
  
 
 ### Geolocation API
-Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken van de Geolocation API. De gebruiker krijgt dan het weer te voor de komende dagen in zijn gebied.
+Ik ga gebruik maken van de Geolocation API om het weer weer te geven in het gebied van de gebruiker. Met behulp van deze API kan ik de geografische locatie van de gebruiker verkrijgen, zoals de breedtegraad en lengtegraad. Hiermee kan ik specifieke weersinformatie ophalen voor dat specifieke gebied. Dit stelt mij in staat om gepersonaliseerde weersvoorspellingen te tonen, afgestemd op de locatie van de gebruiker.
 
 
 ```javascript

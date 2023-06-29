@@ -124,6 +124,11 @@ OpenWeatherAPI is een populaire externe API voor het verkrijgen van weergegevens
 
 Hoewel de OpenWeatherAPI waardevolle weergegevens en functionaliteit biedt, zijn er enkele beperkingen voor gebruikers van de gratis variant. Deze beperkingen kunnen bijvoorbeeld betrekking hebben op het aantal verzoeken dat per dag kan worden gedaan, de gedetailleerdheid van de gegevens of de toegang tot bepaalde functies. 
 
+### Notification API
+Naast het overwegen van externe API's zoals de OpenWeatherAPI, is er ook de Notification Browser API die gebruikt kan worden om meldingen weer te geven aan gebruikers via de browser. Deze API biedt de mogelijkheid om pushmeldingen te sturen naar gebruikers, zelfs wanneer ze niet actief zijn op de betreffende website.
+
+Hoewel de Notification Browser API een krachtige functie is om gebruikers te betrekken en op de hoogte te houden, heb ik ervoor gekozen om hier geen gebruik van te maken vanwege beperkte tijd.
+
 # Welke Libraries ga ik gebruiken?
 
 

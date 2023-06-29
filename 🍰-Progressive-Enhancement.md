@@ -7,7 +7,9 @@ Progressive Enhancement is een benadering in webontwikkeling waarbij er begonnen
 ### Airbnb
 Hoewel Airbnb progressive enhancement toepast, is het belangrijk op te merken dat een groot deel van de functionaliteit van de website afhankelijk is van JavaScript. Zonder JavaScript kunnen gebruikers vrij weinig doen op de website. Om gebruikers hiervan bewust te maken, wordt er een melding weergegeven met de volgende boodschap: "Sorry, maar sommige delen van de Airbnb-website werken niet goed als JavaScript is uitgeschakeld.". Daarnaast is er nog een interessante techniek die Airbnb toepast om de gebruikerservaring te verbeteren. Bij het laden van de pagina zie je een skeleton view, een soort plaatsvervanger, van alle data die normaal gesproken geladen zou moeten worden. Deze skeleton view wordt gecreëerd met behulp van CSS. Het geeft gebruikers een visuele indicatie van waar de inhoud zal verschijnen zodra deze is geladen, waardoor de perceptie van snelheid en responsiviteit wordt versterkt. Dit is een slimme manier om de wachttijd te verminderen en de gebruikerservaring te verbeteren terwijl de gegevens achter de schermen worden opgehaald.
 <br>
+<br>
 Dus naast het toepassen van progressive enhancement en het afhankelijk zijn van JavaScript, maakt Airbnb ook gebruik van CSS om een voorlopige weergave van de data te tonen. Dit draagt bij aan de algehele snelheid en bruikbaarheid van de website, waardoor gebruikers sneller kunnen beginnen met het verkennen van de beschikbare accommodaties.
+<br>
 <br>
 <img width="1435" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/e0e8977f-02d3-4f0d-b7f4-c777d8e8e558">
 

@@ -86,7 +86,9 @@ Ik ga gebruik maken van de Geolocation API om het weer weer te geven in het gebi
 <img width="314" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/c5661e7b-ede5-4a9c-98e1-308a215951c1">
 
 ## 3rd party API's
-Voor het ophalen van weerdata gebruik ik een 3rd party API van [WeatherAPI](https://weatherapi.com). 
+Voor het verkrijgen van accurate weerdata maak ik gebruik van een externe API van [WeatherAPI](https://weatherapi.com/). WeatherAPI is een vertrouwde en uitgebreide weerdienst die ontwikkelaars toegang biedt tot een breed scala aan weergegevens en voorspellingen.
+
+Door gebruik te maken van de WeatherAPI kan ik betrouwbare en realtime weerinformatie integreren in mijn applicaties.
 
 ```javascript
 // Ophalen van weerdata

@@ -85,7 +85,7 @@ Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken v
 
 <img width="314" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/c5661e7b-ede5-4a9c-98e1-308a215951c1">
 
-## 3rd part API's
+## 3rd party API's
 Voor het ophalen van weerdata gebruik ik een 3rd party API van [WeatherAPI](weatherapi.com). 
 
 ```javascript
@@ -116,6 +116,9 @@ Voor het ophalen van weerdata gebruik ik een 3rd party API van [WeatherAPI](weat
   ```
 
 <img width="727" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/7643b10c-9e37-4473-b1b0-b959574b6271"> 
+
+
+## Welke API's heb ik nog meer onderzocht?
 
 
 # Welke Libraries ga ik gebruiken?

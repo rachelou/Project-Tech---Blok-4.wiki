@@ -13,6 +13,25 @@ Dus naast het toepassen van progressive enhancement en het afhankelijk zijn van 
 <br>
 <img width="1435" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/e0e8977f-02d3-4f0d-b7f4-c777d8e8e558">
 
+### Ebay
+Ebay past een techniek toe waarbij alle elementen die afhankelijk zijn van JavaScript in een "js-only" class worden geplaatst. Met behulp van de volgende code worden alle elementen binnen deze class verborgen:
+
+```html
+<style>
+                .js-only {
+                    display: none !important;
+                }
+            </style>
+```
+<br>
+<br>
+Wanneer een HTML-element de class "js-only" heeft, zal de CSS-regel in deze code ervoor zorgen dat het element niet wordt weergegeven door de "display" eigenschap op "none" in te stellen. Door het gebruik van de "!important" verklaring wordt ervoor gezorgd dat deze regel prioriteit heeft boven andere CSS-regels die mogelijk op het element van toepassing zijn.
+<br?
+<img width="1439" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/905c4852-7e4d-4353-bdab-53e9d6845ab9">
+
+
+
+
 
 ## Hoe heb ik Progressive Enhancement toegepast in mijn project?
 

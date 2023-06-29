@@ -119,7 +119,10 @@ Voor het ophalen van weerdata gebruik ik een 3rd party API van [WeatherAPI](weat
 
 
 ## Welke API's heb ik nog meer onderzocht?
+### Openweather API
+OpenWeatherAPI is een populaire externe API voor het verkrijgen van weergegevens. Na zorgvuldige overweging heb ik ervoor gekozen om geen gebruik te maken van de OpenWeatherAPI vanwege de beperkingen die gepaard gaan met de gratis versie van deze externe API.
 
+Hoewel de OpenWeatherAPI waardevolle weergegevens en functionaliteit biedt, zijn er enkele beperkingen voor gebruikers van de gratis variant. Deze beperkingen kunnen bijvoorbeeld betrekking hebben op het aantal verzoeken dat per dag kan worden gedaan, de gedetailleerdheid van de gegevens of de toegang tot bepaalde functies. 
 
 # Welke Libraries ga ik gebruiken?
 

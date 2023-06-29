@@ -29,7 +29,10 @@ Wanneer een HTML-element de class "js-only" heeft, zal de CSS-regel in deze code
 <img width="1439" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/905c4852-7e4d-4353-bdab-53e9d6845ab9">
 
 
-
+### ChatGPT
+ChatGPT is een webapplicatie ontwikkeld door OpenAI. Wanneer JavaScript is uitgeschakeld, resulteert dit in een wit scherm zonder verdere melding of fallback-techniek. Dit is een voorbeeld waar progressive enhancement (PE) niet goed is toegepast.
+<br>
+<img width="1433" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/21789cfa-be3e-4b09-975a-931f2b766c16">
 
 
 ## Hoe heb ik Progressive Enhancement toegepast in mijn project?

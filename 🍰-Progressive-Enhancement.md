@@ -104,8 +104,10 @@ return  true;
 
 };
 
-<img width="664" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/414c9cd1-a611-480c-b91e-9811ac0315c3">
 ```
+
+<img width="664" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/414c9cd1-a611-480c-b91e-9811ac0315c3">
+
 
 
 

@@ -26,6 +26,7 @@ Ebay past een techniek toe waarbij alle elementen die afhankelijk zijn van JavaS
 <br>
 Wanneer een HTML-element de class "js-only" heeft, zal de CSS-regel in deze code ervoor zorgen dat het element niet wordt weergegeven door de "display" eigenschap op "none" in te stellen. Door het gebruik van de "!important" verklaring wordt ervoor gezorgd dat deze regel prioriteit heeft boven andere CSS-regels die mogelijk op het element van toepassing zijn.
 <br>
+<br>
 <img width="1439" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/905c4852-7e4d-4353-bdab-53e9d6845ab9">
 
 

@@ -86,7 +86,6 @@ Het kan ook zo zijn dat gebruikers een browser hebben, waarbij de validatie voor
 <img width="664" alt="image" src="https://github.com/rachelou/Project-Tech---Blok-4/assets/74224093/414c9cd1-a611-480c-b91e-9811ac0315c3">
 <br>
 <br>
-***
 
 Validatie voor het naamveld als HTML browser validatie niet ondersteunt wordt:
 

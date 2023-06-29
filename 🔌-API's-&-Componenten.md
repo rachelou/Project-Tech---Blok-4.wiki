@@ -6,54 +6,58 @@
 De Fetch API is een web-API die beschikbaar is in moderne webbrowsers en kan worden gebruikt om HTTP-verzoeken te maken vanuit JavaScript en om de bijbehorende HTTP-responsen te verwerken. Met de Fetch API kun je data in verschillende formaten, zoals JSON en XML, ophalen van een server en deze gebruiken om dynamische webpagina's te bouwen. Ik zal deze API gebruiken om data van de server op te halen. 
 
 
-`// Event handler voor het klikken op de knop`
+```javascript
+// Event handler voor het klikken op de knop
 
-`const  handleButtonClick  = () => {`
+const  handleButtonClick  = () => {
 
-`if (validateName()) {`
+if (validateName()) {
 
-`setButtonDisabled(true);`
+setButtonDisabled(true);
 
   
 
-`fetch("http://localhost:4123/submit-date-range", {`
+fetch("http://localhost:4123/submit-date-range", {
 
-`method:  "POST",`
+method:  "POST",
 
-`headers: {`
+headers: {
 
-`"Content-Type":  "application/json",`
+"Content-Type":  "application/json",
 
-`},`
+},
 
-`body:  JSON.stringify({ dateRange, name }),`
+body:  JSON.stringify({ dateRange, name }),
 
-`})`
+})
 
-`.then((response) =>  response.text())`
+.then((response) =>  response.text())
 
-`.then((data) => {`
+.then((data) => {
 
-`setServerResponse(data);`
+setServerResponse(data);
 
-`})`
+})
 
-`.catch((error) => {`
+.catch((error) => {
 
-`console.error("Fout:", error);`
+console.error("Fout:", error);
 
-`});`
+});
 
-`}`
+}
 
-`};`
+};
+
+```
  
 
 ### Geolocation API
 Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken van de Geolocation API. De gebruiker krijgt dan het weer te voor de komende dagen in zijn gebied.
 
 
-```// Ophalen van weerdata
+```javascript
+// Ophalen van weerdata
   useEffect(() => {
     navigator.geolocation.getCurrentPosition(
       (position) => {
@@ -84,7 +88,8 @@ Om het weer te weergeven in in het gebied van de gebruiker ga ik gebruik maken v
 ## 3rd part API's
 Voor het ophalen van weerdata gebruik ik een 3rd party API van [WeatherAPI](weatherapi.com). 
 
-```// Ophalen van weerdata
+```javascript
+// Ophalen van weerdata
   useEffect(() => {
     navigator.geolocation.getCurrentPosition(
       (position) => {
